@@ -122,7 +122,7 @@ TEST_CASE("sorting handles reverse sorted input") {
 }
 
 TEST_CASE("sorting handles alternating high and low values") {
-    std::vector<int> values = {5, -5, 5, -5, 5, -5, 5, -5, 5};
+    std::vector<int> values = {5, -5, 5, -5, 5, -5, 5, -5, -5}; //edit: replace 1 positive with negative
     auto mergeResult = SortingAlgorithms::mergeSort(values);
     auto quickResult = SortingAlgorithms::quickSort(values);
 
